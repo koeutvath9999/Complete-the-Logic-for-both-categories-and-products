@@ -1,0 +1,17 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: spring_product_restful_api_sample-main (HomeworkMyself)
+  # jpa, postgres
+  datasource:
+    url: jdbc:postgresql://localhost:5433/ecom_db
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update     # create | update | none
+    show-sql: true          # log generated SQL
+    properties:
+      hibernate:
+        format_sql: true
